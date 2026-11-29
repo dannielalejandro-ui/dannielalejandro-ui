@@ -1,7 +1,7 @@
 <div align="center">
   <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="260" alt="coding gif"/>
 
-  #Daniel Altamirano Silva 👋
+  Daniel Altamirano Silva 👋
   
 
   <a href="https://git.io/typing-svg">
