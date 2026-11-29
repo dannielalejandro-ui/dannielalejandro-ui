@@ -1,8 +1,8 @@
 <div align="center">
   <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="260" alt="coding gif"/>
 
-  # ¡Hola! Soy Daniel Alejandro Altamirano Silva 👋
-  ### Hi! I'm Daniel Alejandro Altamirano Silva 👋
+  #Daniel Altamirano Silva 👋
+  
 
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F75C7E&width=520&lines=Estudiante+de+CFT+Estatal+%F0%9F%87%A8%F0%9F%87%B1;CFT+State+Student+%F0%9F%87%A8%F0%9F%87%B1;Java+%26+Python+Developer;Valpara%C3%ADso%2C+Chile" alt="Typing SVG" />
